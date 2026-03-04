@@ -1,0 +1,54 @@
+.proof {
+  max-width: 560px;
+}
+
+.tagline {
+  color: var(--fg-muted);
+  margin-bottom: 1.5rem;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.checklist li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.checklist li.ok {
+  color: var(--success);
+}
+
+.note {
+  font-size: 0.95rem;
+  color: var(--fg-muted);
+  margin-bottom: 1.5rem;
+}
+
+.links {
+  margin-bottom: 1.5rem;
+}
+
+.links code {
+  background: var(--hover);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.back {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #fff !important;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.back:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}

@@ -1,0 +1,83 @@
+.dashboard {
+  max-width: 720px;
+}
+
+.subtitle {
+  color: var(--fg-muted);
+  margin-bottom: 1.5rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  color: var(--fg-muted);
+}
+
+.scoreRing {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.scoreValue {
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreLabel {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--fg-muted);
+}
+
+.breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+}
+
+.bigScore {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+.pipeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.jobList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.jobList li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.jobList li:last-child {
+  border-bottom: none;
+}
+
+.notifList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notifList li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}

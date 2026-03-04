@@ -1,0 +1,96 @@
+.resume {
+  max-width: 640px;
+}
+
+.subtitle {
+  color: var(--fg-muted);
+  margin-bottom: 1.5rem;
+}
+
+.scoreCard {
+  background: var(--header-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.scoreCard h2 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.scoreValue {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0.25rem 0;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+
+.alert {
+  background: rgba(191, 72, 0, 0.1);
+  border: 1px solid var(--warning);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.card {
+  margin-bottom: 1rem;
+}
+
+.card h2,
+.card label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--hover);
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.removeChip {
+  padding: 0 0.25rem;
+  font-size: 1rem;
+  line-height: 1;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--fg-muted);
+}
+
+.removeChip:hover {
+  color: var(--fg);
+}

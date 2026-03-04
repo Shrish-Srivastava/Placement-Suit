@@ -1,0 +1,71 @@
+.applications {
+  max-width: 720px;
+}
+
+.subtitle {
+  color: var(--fg-muted);
+  margin-bottom: 1.5rem;
+}
+
+.empty {
+  color: var(--fg-muted);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card {
+  background: var(--header-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.stageBadge {
+  font-size: 0.85rem;
+  padding: 0.2rem 0.5rem;
+  background: var(--hover);
+  border-radius: 6px;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+  margin-top: 0.5rem;
+}
+
+.meta span {
+  margin-right: 1rem;
+}
+
+.actions {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.actions label {
+  font-size: 0.9rem;
+}
+
+.actions select {
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--header-bg);
+  color: var(--fg);
+  font-size: 0.95rem;
+}
